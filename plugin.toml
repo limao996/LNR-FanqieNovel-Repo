@@ -1,0 +1,44 @@
+id = "io.limao996.fanqielib"
+name = "番茄小说"
+author = "limao996"
+categories = ["novel","others"]
+summary = "数据源——番茄小说网🍅"
+is_nsfw = false
+
+description = """
+本插件通过调用第三方番茄API，为用户提供小说与漫画内容。
+
+需要注意的是，插件目前暂无探索页面，且访问速度可能较慢。
+
+欢迎用户前往GitHub提交Issue，提供反馈与建议。
+"""
+
+target_api = 2
+languages = ["zh"]
+copyright = "© 2026 limao996"
+
+[release]
+version_name = "1.0.2"
+version_code = 3
+changelog = """
+1. 将包名更换为新名称
+2. 新增应用图标资源
+"""
+
+[release.download]
+file = "plugin-debug.apk.lnrp"
+output_file = "plugin-debug.apk.lnrp"
+sha1 = "caf1776648475d9f0a11e7887b7d999a0b214f0c"
+
+[privacy]
+data_keys = ["network_access"]
+notes = ""
+
+[links]
+homepage = "https://fq.taijiwang.top/"
+repository = "https://github.com/limao996/LightNovelReaderPlugin-FanqieNovel"
+
+[assets]
+icon = "icon.png"
+banner = "banner.png"
+screenshots = ["screenshot_1.jpg","screenshot_2.jpg","screenshot_3.jpg","screenshot_4.jpg","screenshot_5.jpg"]
